@@ -1,5 +1,6 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { COURSE_SUMMARY } from '../data/bootcampData';
+import { fetchCourseScheduleFromSheet } from '../utils/googleSheetSchedule';
 import aiChipBg from '../assets/images/ai_chip_original_bg_1785136173674.jpg';
 import { ScrollReveal } from './ScrollReveal';
 import {
@@ -23,6 +24,30 @@ interface HeroSectionProps {
 }
 
 export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenApplication, onOpenCalculator }) => {
+  const [scheduleText, setScheduleText] = useState<string>(COURSE_SUMMARY.duration);
+  const [isLoadingSchedule, setIsLoadingSchedule] = useState<boolean>(true);
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    fetchCourseScheduleFromSheet(controller.signal)
+      .then((liveSchedule) => {
+        if (liveSchedule) {
+          setScheduleText(liveSchedule);
+        }
+      })
+      .catch(() => {
+        // Keep fallback value if aborted or network fails
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) {
+          setIsLoadingSchedule(false);
+        }
+      });
+
+    return () => controller.abort();
+  }, []);
+
   return (
     <section id="hero" className="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden w-full max-w-full">
       {/* AI Chip Tech Background Image & Edge Blending */}
@@ -108,7 +133,16 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenApplication, onO
                   </div>
                   <div>
                     <span className="text-xs font-medium text-gray-400 block">개강일정</span>
-                    <span className="text-sm font-bold text-white">{COURSE_SUMMARY.duration}</span>
+                    <span className="text-sm font-bold text-white whitespace-pre-line block leading-relaxed">
+                      {isLoadingSchedule ? (
+                        <span
+                          className="inline-block h-4 w-36 rounded bg-white/10 animate-pulse align-middle"
+                          aria-label="개강일정 불러오는 중"
+                        />
+                      ) : (
+                        scheduleText
+                      )}
+                    </span>
                   </div>
                 </div>
 
