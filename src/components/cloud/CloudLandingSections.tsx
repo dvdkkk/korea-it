@@ -390,7 +390,7 @@ export const CloudLandingSections: React.FC<CloudLandingSectionsProps> = ({
                     '소수 정예 25명 밀착 코칭',
                     '100% 오프라인 실무 집중 훈련',
                     '1:1 이력서 첨삭 및 기업 매칭',
-                    '최대 월 80만원 훈련장려금 지급'
+                    '최대 월 30 ~ 80만원 훈련장려금 지급'
                   ].map((item, idx) => (
                     <li key={idx} className="flex items-center gap-2.5 text-xs text-slate-200">
                       <CheckCircle2 className="w-4 h-4 text-[#22d3ee] shrink-0" />
