@@ -24,7 +24,7 @@ export const ApplicationModal: React.FC<ApplicationModalProps> = ({ isOpen, onCl
     e.preventDefault();
 
     const payload = new FormData();
-    payload.append('_form_id', 'd27fbdc0cf0dcc75e51cae0c0036a2b0');
+    payload.append('_form_id', '914168973e93bda60f4eac1e7cbe1449');
     payload.append('course', '생성형AI × Java 풀스택 개발 부트캠프');
     payload.append('name', formData.name);
     payload.append('phone', formData.phone);
