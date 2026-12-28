@@ -224,11 +224,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenApplication, onO
                 href={CONSULTATION_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={(e) => handlePhoneClick(e, '1668-1640')}
+                onClick={(e) => handlePhoneClick(e, '1800-5027')}
                 className="text-xl font-black text-[#c5a47e] hover:underline cursor-pointer block"
-                title="문의 전화 1668-1640 (PC: 상담신청 / 모바일: 전화연결)"
+                title="문의 전화 1800-5027 (PC: 상담신청 / 모바일: 전화연결)"
               >
-                1668-1640
+                1800-5027
               </a>
             </div>
           </div>

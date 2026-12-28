@@ -40,12 +40,12 @@ export const StickyBottomBar: React.FC<StickyBottomBarProps> = ({
             href={CONSULTATION_URL}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={(e) => handlePhoneClick(e, '1668-1640')}
+            onClick={(e) => handlePhoneClick(e, '1800-5027')}
             className="p-2 sm:px-3 sm:py-2 rounded-xl bg-[#151720] text-gray-300 hover:text-white border border-[#c5a47e]/30 text-xs font-semibold flex items-center gap-1 shadow-md active:scale-95 transition-all cursor-pointer"
-            title="전화상담 1668-1640 (PC: 상담신청 / 모바일: 전화연결)"
+            title="전화상담 1800-5027 (PC: 상담신청 / 모바일: 전화연결)"
           >
             <Phone className="w-4 h-4 text-[#c5a47e]" />
-            <span className="hidden sm:inline">1668-1640</span>
+            <span className="hidden sm:inline">1800-5027</span>
           </a>
 
           <button

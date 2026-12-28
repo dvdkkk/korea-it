@@ -43,7 +43,7 @@ export const AiCourseAssistant: React.FC<{ onOpenApplication: () => void }> = ({
       } else if (lower.includes('신청') || lower.includes('절차') || lower.includes('상담')) {
         botReply = '선발 절차는 [온라인 교육문의] → [방문 대면상담] → [인터뷰] → [최종 합격 발표] → [고용24 신청] 순으로 진행됩니다. 우측 상단 교육문의 버튼을 통해 지금 바로 접수하실 수 있습니다!';
       } else {
-        botReply = `문의해주신 "${query}" 내용에 대해 담당 전문 상담사가 1:1 상세 안내를 도와드릴 수 있습니다. 1668-1640 번호로 전화주시거나 [교육문의] 버튼을 통해 방문상담을 예약해보세요!`;
+        botReply = `문의해주신 "${query}" 내용에 대해 담당 전문 상담사가 1:1 상세 안내를 도와드릴 수 있습니다. 1800-5027 번호로 전화주시거나 [교육문의] 버튼을 통해 방문상담을 예약해보세요!`;
       }
 
       setMessages((prev) => [...prev, { sender: 'bot', text: botReply }]);

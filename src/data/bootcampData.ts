@@ -425,10 +425,10 @@ export const COMPANY_INFO: CompanyInfo = {
   licenseNumber: "서울관악 제2013-02호",
   email: "dvdkjc@naver.com",
   privacyOfficer: "김진철 (dvdkjc@naver.com)",
-  operationsManager: "이원우",
+  operationsManager: "강훈",
   address: "서울시 관악구 봉천로 227 보라매샤르망",
-  phone: "1668-1640",
-  copyright: "Copyright © 2020한국정보교육원 All Rights Reserved."
+  phone: "1800-5027",
+  copyright: "Copyright © 2020 한국정보교육원 All Rights Reserved."
 };
 
 export const getPageCourseSummary = (): CourseSummary => {
