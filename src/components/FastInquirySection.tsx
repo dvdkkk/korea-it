@@ -52,11 +52,11 @@ export const FastInquirySection: React.FC<FastInquirySectionProps> = () => {
                       href={CONSULTATION_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      onClick={(e) => handlePhoneClick(e, '1800-5027')}
+                      onClick={(e) => handlePhoneClick(e, '1668-1640')}
                       className="text-2xl sm:text-3xl font-black text-black tracking-tight hover:opacity-80 transition-opacity block cursor-pointer"
-                      title="전화 문의 (1800-5027)"
+                      title="전화 문의 (1668-1640)"
                     >
-                      1800-5027
+                      1668-1640
                     </a>
                   </div>
                 </div>

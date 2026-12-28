@@ -4,7 +4,7 @@ import type React from 'react';
  * Navigation & Conversion links helper
  */
 
-export const CONSULTATION_URL = 'https://naver.me/FP8xxCfF';
+export const CONSULTATION_URL = 'https://naver.me/FVB6ESIl';
 
 /**
  * Opens the consultation application form in a new window/tab
@@ -36,7 +36,7 @@ export const isMobileDevice = (): boolean => {
  */
 export const handlePhoneClick = (
   e: React.MouseEvent<HTMLElement>,
-  phoneNumber: string = '1800-5027'
+  phoneNumber: string = '1668-1640'
 ) => {
   e.preventDefault();
   if (isMobileDevice()) {

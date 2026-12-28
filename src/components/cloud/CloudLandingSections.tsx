@@ -406,11 +406,11 @@ export const CloudLandingSections: React.FC<CloudLandingSectionsProps> = ({
                   href={CONSULTATION_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={(e) => handlePhoneClick(e, '1800-5027')}
+                  onClick={(e) => handlePhoneClick(e, '1668-1640')}
                   className="text-xl font-extrabold text-[#22d3ee] hover:text-[#38bdf8] hover:underline cursor-pointer block transition-colors"
-                  title="문의 전화 1800-5027 (PC: 상담신청 / 모바일: 전화연결)"
+                  title="문의 전화 1668-1640 (PC: 상담신청 / 모바일: 전화연결)"
                 >
-                  1800-5027
+                  1668-1640
                 </a>
               </div>
             </div>
